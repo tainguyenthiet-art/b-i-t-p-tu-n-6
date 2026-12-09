@@ -1,0 +1,1 @@
+ds=list(map(int, input().split()))
