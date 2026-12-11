@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-dfummoqe\main.py", line 2, in <module>
+    print(n[0])
+          ~^^^
+IndexError: tuple index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-z2crxg2v\main.py", line 2, in <module>
+    print(n[0])
+          ~^^^
+IndexError: tuple index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-32jcsfif\main.py", line 2, in <module>
+    print(n[0])
+          ~^^^
+IndexError: tuple index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2j0mw8ie\main.py", line 2, in <module>
+    print(n[0])
+          ~^^^
+IndexError: tuple index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tounmje7\main.py", line 2, in <module>
+    print(n[0])
+          ~^^^
+IndexError: tuple index out of range
